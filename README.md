@@ -56,10 +56,3 @@ It is built for **crypto traders** who want to join a curated trading community,
 ## Links
 
 - Telegram bot: https://t.me/VALETradebot
-
-## Related projects
-
-Related tools:
-
-- [TON Liquid Staking Platform](https://github.com/DeFiTON/ton-liquid-staking-platform)
-- [Telegram Stars CPA Tasks Bot](https://github.com/DeFiTON/telegram-stars-cpa-tasks-bot)
